@@ -1,0 +1,74 @@
+To-Do
+- Add particle effects that run before teleportation and resolve after teleportation.
+    - 1: Particles should be blue/purple stars (reminiscent of ender particles) that are shaped like Genshin Impact
+         Primagems and spiral around the player is a miniature blizzard. They make sound.
+    - 2: We are making Genshin stars. They will grow bigger and then the area expands and shrinks back to normal size.
+    - 3: Near the end of the teleportation, the large particles explode.
+    - 4: At the end of the teleportation, a spectral avatar of the God Beast engulfs the player and does something cool.
+
+- Create custom dimension that uses void/custom biome.
+- Have teleport cancel if moves or damage.
+- Temporarily add custom biome to Overworld that mimics void biome.
+- Configure custom dimension to not allow players to destroy blocks, place blocks, or attack.
+   - For no breaking or destroying blocks, check aether and blue skies mods(Boss Fights).
+- Temporarily generate preset rooms for attunement selection with space for eight statues in custom dimension.
+- Force preset rooms to generate in a fixed manner.
+- Create custom entity model for generic statue.
+- Create custom entity that uses model and spawns in custom dimension in preset room.
+- Have statue teleport the player to where they were in the Overworld when right-clicked.
+- Create event to change specific attunement variable in attunement capability.
+- Create custom advancement that is unlocked when specific attunement-unlocking events are triggered.
+- Have statue trigger event when right-clicked.
+
+
+Deliverables
+- Six attunement vials that correspond to each Soaring Spire.
+When right-clicked, teleports player to separate dimension at specific coords.
+
+- Custom, prebuilt dimension that removes the inventories of entities upon
+entering and does not allow players to destroy blocks, place blocks, or attack.
+Will contain six rooms, each of which has eight statues. Returns items to players
+when they exit the dimension.
+
+ - Custom entity statues that, when right-clicked, triggers the attunement-granting
+scene and teleports the player to the Spire exit.
+
+ - A custom event where the player is surrounded by particles (determined by the
+ Spire), gains an Attunement, and unlocks an advancement for gaining an attunement
+ from the corresponding Spire.
+
+
+
+Scene
+- After completing their judgment,
+  the player receives an attunement
+  vial that corresponds with a Spire.
+
+- After drinking the vial, the player
+  is engulfed in particles and teleported
+  to another dimension.
+
+- In that dimension, the player, without
+  their inventory items nor the ability to
+  break or place blocks, is surrounded by eight
+  statues that represent each attunement offered
+  by the Spire.
+
+- The player will select a statue, and earn that
+  attunement. They will receive an advancement that
+  acknowledges their receival of an attunement from
+  the corresponding spire and be teleported out of
+  the dimension with all of their items to the
+  exit of the Spire.
+
+
+
+
+Idea
+- people can do things outside there disaplin/attunment given magic is it match less effission and better to get the attunement, however.
+
+
+Logical Operators: ....logic
+== : thing (be equal) thing
+&& : thing + thing (be true)
+| : thi

@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "sasmod:item/attunment_vile2"
+  }
+}

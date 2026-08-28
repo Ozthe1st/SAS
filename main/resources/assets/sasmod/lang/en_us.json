@@ -1,0 +1,15 @@
+{
+
+  "item.sasmod.attunment_vile1" : "Serpent Spire Attunment Vile",
+  "item.sasmod.attunment_vile2" : "Hydra Spire Attunment Vile",
+  "item.sasmod.attunment_vile3" : "Tiger Spire Attunment Vile",
+  "item.sasmod.attunment_vile4" : "Phoenix Spire Attunment Vile",
+  "item.sasmod.attunment_vile5" : "Tortoise Spire Attunment Vile",
+  "item.sasmod.attunment_vile6" : "Spider SpireAttunment Vile",
+  "item.sasmod.mana_watch" : "Mana Watch",
+  "item.sasmod.teleporter" : "Teleport Item",
+  "key.category.attunment" : "SAS Attunment Keys",
+  "key.sas.activate" : "Activate",
+  "key.sas.activate_wheel" : "the Wheel"
+
+}
